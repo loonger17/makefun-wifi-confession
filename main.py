@@ -2,10 +2,7 @@ import os
 from pathlib import Path
 
 
-LINE = (
-    "Every night I wait for the big kiss, then drop the Wi-Fi so you'll come over "
-    "and hold me. The toaster says I should just ask."
-)
+LINE = "I keep dropping the Wi-Fi so you'll come over; the toaster says that's not flirting, it's a service outage. Kiss me before the router starts asking questions."
 
 
 def main():
